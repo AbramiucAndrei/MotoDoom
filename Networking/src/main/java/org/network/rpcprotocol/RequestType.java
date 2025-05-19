@@ -1,0 +1,14 @@
+package org.network.rpcprotocol;
+
+
+public enum RequestType {
+    LOGIN,
+    REGISTER_PARTICIPANT,
+    GET_RACES_BY_CAPACITY,
+    GET_NUMBER_OF_RACE_PARTICIPANTS,
+    GET_ALL_TEAMS,
+    GET_TEAM_BY_NAME,
+    GET_TEAM_MEMBERS,
+    GET_RACE_CAPACITY,
+    GET_ALL_RACES
+}

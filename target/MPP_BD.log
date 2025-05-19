@@ -1,0 +1,6 @@
+14 May 2025 20:23:24,022 INFO  org.server.StartRpcServer 30 main - Server properties set {jdbc.url=jdbc:sqlite:C:\~Local Disk D\MPP\Java\client_server_try\curse.sqlite, contest.server.port=55556}
+14 May 2025 20:23:24,070 INFO  org.persistence.repository.jdbc.ParticipantRepository 22 <init> - Initializing ParticipantRepository with properties: {jdbc.url=jdbc:sqlite:C:\~Local Disk D\MPP\Java\client_server_try\curse.sqlite, contest.server.port=55556}
+14 May 2025 20:23:24,090 DEBUG org.server.StartRpcServer 55 main - Starting server on port: 55556
+14 May 2025 20:23:24,093 DEBUG org.network.utils.AbsConcurrentServer 13 <init> - Concurrent AbstractServer
+14 May 2025 20:23:24,095 INFO  org.network.utils.ContestRpcConcurrentServer 18 <init> - Chat- ChatRpcConcurrentServer
+14 May 2025 20:23:24,128 INFO  org.network.utils.AbstractServer 23 start - Waiting for clients ...

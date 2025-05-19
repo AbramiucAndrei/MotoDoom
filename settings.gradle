@@ -1,0 +1,8 @@
+rootProject.name = 'client_server_try'
+include ':Model'
+include 'Persistence'
+include 'Services'
+include 'Networking'
+include 'Server'
+include 'ClientFX1'
+

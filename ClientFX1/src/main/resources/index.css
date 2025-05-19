@@ -1,0 +1,140 @@
+/* General Styles */
+* {
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+.root {
+    -fx-padding: 10;
+}
+
+/* TabPane Styles */
+.tab-pane {
+    -fx-background-color: #f4f4f4;
+    -fx-border-radius: 5;
+    -fx-border-color: #d3d3d3;
+    -fx-border-width: 1;
+}
+
+.tab {
+    -fx-font-weight: bold;
+    -fx-background-color: #e1e1e1;
+}
+
+.tab:selected {
+    -fx-background-color: #c0c0c0;
+}
+
+.tab-header-area {
+    -fx-padding: 5 0 5 0;
+}
+
+/* Label Styles */
+.label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.label:underlined {
+    -fx-text-decoration: underline;
+}
+
+/* TextField Styles */
+.text-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0b0b0;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+}
+
+.text-field:focused {
+    -fx-border-color: #4d90fe;
+    -fx-background-color: #f0f8ff;
+}
+
+/* ChoiceBox Styles */
+.choice-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0b0b0;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+}
+
+.choice-box:focused {
+    -fx-border-color: #4d90fe;
+    -fx-background-color: #f0f8ff;
+}
+
+/* Button Styles */
+.button {
+    -fx-background-color: #4d90fe;
+    -fx-text-fill: white;
+    -fx-padding: 10 20;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-border-color: #4d90fe;
+    -fx-border-radius: 5;
+}
+
+.button:hover {
+    -fx-background-color: #357ae8;
+}
+
+.button:pressed {
+    -fx-background-color: #2873c2;
+}
+
+/* TableView Styles */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d3d3d3;
+    -fx-border-width: 1;
+    -fx-padding: 5;
+}
+
+.table-column {
+    -fx-alignment: CENTER;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.table-column:selected {
+    -fx-background-color: #d3d3d3;
+}
+
+/* ScrollPane Styles */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+/* Login Styles */
+#textUsername, #textPassword {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b0b0b0;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+}
+
+#btnLogin {
+    -fx-background-color: #4d90fe;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-border-color: #4d90fe;
+}
+
+#btnLogin:hover {
+    -fx-background-color: #357ae8;
+}
+
+#btnLogin:pressed {
+    -fx-background-color: #2873c2;
+}
+
+/* Miscellaneous */
+#vboxMain {
+    -fx-spacing: 10;
+}

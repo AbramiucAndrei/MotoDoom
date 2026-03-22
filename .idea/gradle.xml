@@ -13,6 +13,7 @@
             <option value="$PROJECT_DIR$/Model" />
             <option value="$PROJECT_DIR$/Networking" />
             <option value="$PROJECT_DIR$/Persistence" />
+            <option value="$PROJECT_DIR$/REST_Services" />
             <option value="$PROJECT_DIR$/Server" />
             <option value="$PROJECT_DIR$/Services" />
           </set>

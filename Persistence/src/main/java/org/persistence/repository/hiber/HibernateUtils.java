@@ -21,6 +21,12 @@ public class HibernateUtils {
                 .addAnnotatedClass(Entity.class)
                 .addAnnotatedClass(Race.class)
                 .addAnnotatedClass(Team.class)
+                .setProperty("hibernate.dialect", "org.hibernate.community.dialect.SQLiteDialect")
+                .setProperty("hibernate.connection.driver_class", "org.sqlite.JDBC")
+                .setProperty("hibernate.connection.url", "jdbc:sqlite:C:\\~Local Disk D\\MPP\\Java\\client_server_try\\curse.sqlite")
+                .setProperty("hibernate.show_sql", "true")
+                .setProperty("hibernate.format_sql", "true")
+                .setProperty("hibernate.highlight_sql", "true")
                 .buildSessionFactory();
         return sessionFactory;
     }

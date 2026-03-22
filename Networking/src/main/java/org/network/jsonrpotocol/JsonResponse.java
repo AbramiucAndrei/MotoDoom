@@ -1,6 +1,5 @@
 package org.network.jsonrpotocol;
 
-import com.fasterxml.jackson.annotation.JsonProperty;
 import org.model.Participant;
 import org.model.Race;
 import org.model.Team;

@@ -8,8 +8,6 @@ import org.network.utils.ServerException;
 import org.persistence.RaceInterface;
 import org.persistence.TeamInterface;
 import org.persistence.repository.jdbc.ParticipantRepository;
-import org.persistence.repository.jdbc.RaceRepository;
-import org.persistence.repository.jdbc.TeamRepository;
 
 import org.persistence.repository.hiber.RaceRepositoryHiber;
 import org.persistence.repository.hiber.TeamRepositoryHiber;

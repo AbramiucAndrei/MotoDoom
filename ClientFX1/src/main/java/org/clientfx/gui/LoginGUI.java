@@ -1,6 +1,5 @@
 package org.clientfx.gui;
 
-import com.sun.tools.javac.Main;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -12,7 +11,6 @@ import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 import org.services.ContestException;
-import org.services.ObserverInterface;
 import org.services.ServiceInterface;
 
 import java.io.IOException;

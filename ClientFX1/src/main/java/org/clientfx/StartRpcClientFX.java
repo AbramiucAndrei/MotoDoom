@@ -3,19 +3,15 @@ package org.clientfx;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
-import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 import org.network.jsonrpotocol.ContestServicesJsonProxy;
 import org.services.ServiceInterface;
-import org.services.ServiceInterface;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.clientfx.gui.LoginGUI;
-import org.network.rpcprotocol.ContestServicesRpcProxy;
-import org.services.ServiceInterface;
 
 import java.io.File;
 import java.io.IOException;

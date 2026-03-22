@@ -1,10 +1,8 @@
 package org.network.jsonrpotocol;
 
-import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;
-import com.sun.nio.sctp.SendFailedNotification;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.model.Admin;
@@ -12,7 +10,6 @@ import org.model.Participant;
 import org.model.Race;
 import org.model.Team;
 
-import org.network.rpcprotocol.Request;
 import org.network.rpcprotocol.RequestType;
 import org.network.rpcprotocol.ResponseType;
 import org.services.ContestException;

@@ -13,7 +13,7 @@ import static jakarta.persistence.GenerationType.IDENTITY;
 public class Entity <idType> implements Serializable {
 
     @Id
-    @GeneratedValue(strategy = IDENTITY)
+    @GeneratedValue(strategy = GenerationType.AUTO)
     private idType id;
 
     public Entity(idType id) {

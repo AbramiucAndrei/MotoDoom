@@ -11,7 +11,7 @@ public class Race extends Entity<Integer>{
     private String engineCapacity;
     private String raceName;
 
-    public Race(int id, String engineCapacity, String raceName) {
+    public Race(Integer id, String engineCapacity, String raceName) {
         super(id);
         this.engineCapacity = engineCapacity;
         this.raceName = raceName;

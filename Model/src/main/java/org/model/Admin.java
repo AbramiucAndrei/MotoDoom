@@ -1,5 +1,4 @@
 package org.model;
-import com.fasterxml.jackson.annotation.JsonProperty;
 
 public class Admin extends Entity<Integer>{
     private String username;

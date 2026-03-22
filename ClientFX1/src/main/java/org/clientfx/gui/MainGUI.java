@@ -10,10 +10,12 @@ import javafx.scene.control.*;
 import javafx.scene.layout.VBox;
 import javafx.util.StringConverter;
 
+import org.model.Participant;
+import org.model.Race;
+import org.model.Team;
 import org.services.ContestException;
 import org.services.ObserverInterface;
 import org.services.ServiceInterface;
-import org.model.*;
 
 import java.util.List;
 import java.util.Map;

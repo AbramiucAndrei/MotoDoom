@@ -1,15 +1,21 @@
 package org.persistence.repository.hiber;
 
-import org.hibernate.Hibernate;
 import org.hibernate.Session;
 import org.hibernate.Transaction;
 import org.model.Race;
 import org.persistence.RaceInterface;
+import org.springframework.stereotype.Component;
 
 import java.util.List;
 import java.util.Objects;
 
+
+@Component
 public class RaceRepositoryHiber implements RaceInterface {
+
+    public RaceRepositoryHiber(){
+    }
+
     @Override
     public List<Race> getRacesByEngineCapacity(String engineCapacity) {
         try (Session session = HibernateUtils.getSessionFactory().openSession()) {
@@ -76,6 +82,8 @@ public class RaceRepositoryHiber implements RaceInterface {
             if (race != null) {
                 session.remove(race);
                 session.flush();
+            }else{
+                throw new RuntimeException("race doesn't exist");
             }
 
             tx.commit();

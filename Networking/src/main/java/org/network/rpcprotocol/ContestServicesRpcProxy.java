@@ -4,7 +4,6 @@ import org.model.Admin;
 import org.model.Participant;
 import org.model.Race;
 import org.model.Team;
-import org.model.Admin;
 import org.services.ObserverInterface;
 import org.services.ServiceInterface;
 import org.services.ContestException;
